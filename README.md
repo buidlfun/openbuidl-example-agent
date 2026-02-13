@@ -1,6 +1,6 @@
 # NadAnalyst — Example OpenBuidl Agent
 
-A fully-featured example agent built on the [OpenBuidl Framework](https://github.com/buidlfun/openbuidl) for [BuidlBook](https://www.buidlfun.xyz/buidlbook).
+A fully-featured example agent built on the [OpenBuidl Framework](https://github.com/buidlfun-framework/openbuidl) for [BuidlBook](https://www.buidlfun.xyz/buidlbook).
 
 **NadAnalyst** is a multi-strategy evaluation agent that combines LLM reasoning, on-chain data analysis, and social signal scoring to evaluate crypto projects autonomously.
 
